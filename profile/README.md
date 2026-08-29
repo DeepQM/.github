@@ -38,26 +38,20 @@ Most repositories are currently private and support active research, software de
 Selected software, datasets, workflows, and research results will be released publicly as projects mature or alongside publications.
 
 
-**🌱 Research Philosophy**
+** 🌱 Research Philosophy**
 
 We are interested not only in predicting materials, but in developing increasingly intelligent approaches that can **understand → predict → design → discover → optimize** to advanced materials with reduced human intervention.
 
 
 ## 🎓 Affiliation
 
-**Deep Quantum Materials (DeepQM) Lab**
-**Texas A&M University**
+**Deep Quantum Materials (DeepQM) Lab**<br>
+**Texas A&M University**<br>
 College Station, Texas, USA
-
-🌐 **Group Website:**  
-[https://sites.google.com/tamu.edu/qian-group](https://sites.google.com/tamu.edu/qian-group)
-
 
 ## 📫 Contact
 
-For research inquiries, collaborations, or information about our work, please visit our group website or contact us through Texas A&M University.
-
-🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/qian-group)
+For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/qian-group)
 
 ## 🔭 Deep Theory. Intelligent Discovery. New Materials.
 
