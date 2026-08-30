@@ -1,4 +1,4 @@
-# 🌌 Deep Quantum Materials (DeepQM) Lab
+# ⚛️ Deep Quantum Materials (DeepQM) Lab
 
 Welcome to the **Deep Quantum Materials (DeepQM) Lab** at **Texas A&M University**. We develop advanced theoretical, computational, and AI-driven approaches to understand, predict, and discover novel quantum and functional materials.
 
@@ -6,7 +6,7 @@ Welcome to the **Deep Quantum Materials (DeepQM) Lab** at **Texas A&M University
 
 Our research combines quantum theory, first-principles simulations, machine learning, and autonomous discovery workflows with the goal of accelerating materials innovation and enabling high-impact technologies.
 
-## 🔬 Research Focus
+## Research Focus
 
 Our research spans several closely connected areas:
 
@@ -14,20 +14,20 @@ Our research spans several closely connected areas:
 
 + **🧠 AI/ML for Materials:** Using machine learning, data-driven models, and generative approaches to accelerate prediction, screening, and discovery
 
-+ **📐 Advanced Quantum Theory:**  Developing and applying advanced theoretical approaches for quantum materials, electronic structure, transport, and materials behavior
++ **📐 Advanced Quantum Theory:**  Developing and applying advanced theoretical approaches for quantum phenomena, electronic structure, and non-equilibrium process
 
-+ 💻 First-Principles & Computational Materials Science
++ **First-Principles & Computational Materials Science:** Predicting materials properties and guiding discovery through first-principles, atomistic, and multiscale simulations
 
-+ **🤖 Autonomous Materials Discovery:**  Developing computational workflows and intelligent agents that can iteratively perform simulation, analysis, learning, and materials exploration
++ **🤖 Autonomous Materials Discovery:**  Developing computational workflows and intelligent agents for simulation, analysis, learning, and materials exploration
 
-+ **🧪 Novel Materials Design:** Connecting fundamental discoveries to materials design, engineering opportunities, and potential technological impact
++ **🧪 Novel Materials Design:** Connecting fundamental discoveries to the design and realization of novel materials with targeted properties and functionalities
 
 + **🚀 Translation toward Emerging Technologies:**  Connecting fundamental discoveries with practical applications by identifying high-impact materials, evaluating technology-relevant properties, and advancing promising concepts toward engineering and commercialization.
 
 
 ## 🧭 Our Vision
 
-We aim to build an integrated research framework connecting **Quantum Theory → High-Performace Computating → AI/ML → Autonomous Discovery → Novel Materials → Impact** with an emphasis on both fundamental scientific understanding and pathways toward practical technologies.
+We aim to build an integrated research framework connecting **Quantum Theory → High-Performace Computing → AI/ML → Autonomous Discovery → Novel Materials → Impact** with an emphasis on both fundamental scientific understanding and pathways toward practical technologies.
 
 
 
