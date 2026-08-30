@@ -2,7 +2,7 @@
 
 Welcome to the **Deep Quantum Materials (DeepQM) Lab** at **Texas A&M University**. We develop advanced theoretical, computational, and AI-driven approaches to understand, predict, and discover novel quantum and functional materials.
 
-**Group Website:** [https://sites.google.com/tamu.edu/qian-group](https://sites.google.com/tamu.edu/qian-group)
+**Group Website:** [https://sites.google.com/tamu.edu/DeepQM](https://sites.google.com/tamu.edu/DeepQM)
 
 Our research combines quantum theory, first-principles simulations, machine learning, and autonomous discovery workflows with the goal of accelerating materials innovation and enabling high-impact technologies.
 
@@ -46,6 +46,6 @@ College Station, Texas, USA
 
 ## Contact
 
-For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/qian-group)
+For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/DeepQM)
 
 ## Deep Theory. Intelligent Discovery. New Materials
