@@ -58,7 +58,7 @@ College Station, Texas, USA
 
 ## Contact
 
-For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/DeepQM)
+For research inquiries, collaborations, or information about our work, please [Visit the DeepQM Group Website 🌐](https://sites.google.com/tamu.edu/DeepQM)
 
 <br>
 
