@@ -2,7 +2,7 @@
 
 Welcome to the **Deep Quantum Materials (DeepQM) Lab** at **Texas A&M University**. We develop advanced theoretical, computational, and AI-driven approaches to understand, predict, and discover novel quantum and functional materials.
 
-🌐 **Group Website:** [https://sites.google.com/tamu.edu/qian-group](https://sites.google.com/tamu.edu/qian-group)
+**Group Website:** [https://sites.google.com/tamu.edu/qian-group](https://sites.google.com/tamu.edu/qian-group)
 
 Our research combines quantum theory, first-principles simulations, machine learning, and autonomous discovery workflows with the goal of accelerating materials innovation and enabling high-impact technologies.
 
@@ -24,28 +24,28 @@ Our research spans several closely connected areas:
 
 + **🚀 Translation toward Emerging Technologies:**  Connecting fundamental discoveries with practical applications by identifying high-impact materials, evaluating technology-relevant properties, and advancing promising concepts toward engineering and commercialization.
 
-## 🧭 Our Vision
+## Our Vision
 
 We aim to build an integrated research framework connecting **Quantum Theory → High-Performace Computing → AI/ML → Autonomous Discovery → Novel Materials → Impact** with an emphasis on both fundamental scientific understanding and pathways toward practical technologies.
 
-## 🚀 GitHub Repositories
+## GitHub Repositories
 
 Most repositories are currently private and support active research, software development, student projects, and internal collaboration.
 
 Selected software, datasets, workflows, and research results will be released publicly as projects mature or alongside publications.
 
-**🌱 Research Philosophy**
+## Research Philosophy
 
 We are interested not only in predicting materials, but in developing increasingly intelligent approaches that can **understand → predict → design → discover → optimize** to advanced materials with reduced human intervention.
 
-## 🎓 Affiliation
+## Affiliation
 
 **Deep Quantum Materials (DeepQM) Lab**<br>
 **Texas A&M University**<br>
 College Station, Texas, USA
 
-## 📫 Contact
+## Contact
 
 For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/qian-group)
 
-## 🔭 Deep Theory. Intelligent Discovery. New Materials
+## Deep Theory. Intelligent Discovery. New Materials
