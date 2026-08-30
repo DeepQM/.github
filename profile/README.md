@@ -4,7 +4,9 @@ Welcome to the **Deep Quantum Materials (DeepQM) Lab** at **Texas A&M University
 
 **Group Website:** [https://sites.google.com/tamu.edu/DeepQM](https://sites.google.com/tamu.edu/DeepQM)
 
-Our research combines quantum theory, first-principles simulations, machine learning, and autonomous discovery workflows with the goal of accelerating materials innovation and enabling high-impact technologies.
+Our research combines quantum theory, first-principles simulations, machine learning, and autonomous discovery workflows with the goal of accelerating materials innovation and enabling high-impact technologies. 
+
+<br>
 
 ## Research Focus
 
@@ -24,9 +26,13 @@ Our research spans several closely connected areas:
 
 + **🚀 Translation toward Emerging Technologies:**  Connecting fundamental discoveries with practical applications by identifying high-impact materials, evaluating technology-relevant properties, and advancing promising concepts toward engineering and commercialization.
 
+<br>
+
 ## Our Vision
 
 We aim to build an integrated research framework connecting **Quantum Theory → High-Performace Computing → AI/ML → Autonomous Discovery → Novel Materials → Impact** with an emphasis on both fundamental scientific understanding and pathways toward practical technologies.
+
+<br>
 
 ## GitHub Repositories
 
@@ -34,9 +40,13 @@ Most repositories are currently private and support active research, software de
 
 Selected software, datasets, workflows, and research results will be released publicly as projects mature or alongside publications.
 
+<br>
+
 ## Research Philosophy
 
 We are interested not only in predicting materials, but in developing increasingly intelligent approaches that can **understand → predict → design → discover → optimize** to advanced materials with reduced human intervention.
+
+<br>
 
 ## Affiliation
 
@@ -44,8 +54,12 @@ We are interested not only in predicting materials, but in developing increasing
 **Texas A&M University**<br>
 College Station, Texas, USA
 
+<br>
+
 ## Contact
 
 For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/DeepQM)
+
+<br>
 
 ## Deep Theory. Intelligent Discovery. New Materials
