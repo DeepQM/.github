@@ -14,9 +14,9 @@ Our research spans several closely connected areas:
 
 + **🧠 AI/ML for Materials:** Using machine learning, data-driven models, and generative approaches to accelerate prediction, screening, and discovery
 
-+ **📐 Advanced Quantum Theory:**  Developing and applying advanced theoretical approaches for quantum phenomena, electronic structure, and non-equilibrium process
++ **🧙 Advanced Quantum Theory:**  Developing and applying advanced theoretical approaches for quantum phenomena, electronic structure, and non-equilibrium process
 
-+ **First-Principles & Computational Materials Science:** Predicting materials properties and guiding discovery through first-principles, atomistic, and multiscale simulations
++ **🌈First-Principles & Computational Materials Science:** Predicting materials properties and guiding discovery through first-principles, atomistic, and multiscale simulations
 
 + **🤖 Autonomous Materials Discovery:**  Developing computational workflows and intelligent agents for simulation, analysis, learning, and materials exploration
 
@@ -24,24 +24,19 @@ Our research spans several closely connected areas:
 
 + **🚀 Translation toward Emerging Technologies:**  Connecting fundamental discoveries with practical applications by identifying high-impact materials, evaluating technology-relevant properties, and advancing promising concepts toward engineering and commercialization.
 
-
 ## 🧭 Our Vision
 
 We aim to build an integrated research framework connecting **Quantum Theory → High-Performace Computing → AI/ML → Autonomous Discovery → Novel Materials → Impact** with an emphasis on both fundamental scientific understanding and pathways toward practical technologies.
 
-
-
-## 💻 GitHub Repositories
+## 🚀 GitHub Repositories
 
 Most repositories are currently private and support active research, software development, student projects, and internal collaboration.
 
 Selected software, datasets, workflows, and research results will be released publicly as projects mature or alongside publications.
 
-
-** 🌱 Research Philosophy**
+**🌱 Research Philosophy**
 
 We are interested not only in predicting materials, but in developing increasingly intelligent approaches that can **understand → predict → design → discover → optimize** to advanced materials with reduced human intervention.
-
 
 ## 🎓 Affiliation
 
@@ -53,15 +48,4 @@ College Station, Texas, USA
 
 For research inquiries, collaborations, or information about our work, please visit our group website.  🌐 [Visit the DeepQM Group Website](https://sites.google.com/tamu.edu/qian-group)
 
-## 🔭 Deep Theory. Intelligent Discovery. New Materials.
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## 🔭 Deep Theory. Intelligent Discovery. New Materials
