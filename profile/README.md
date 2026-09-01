@@ -22,7 +22,7 @@ Our research spans several closely connected areas:
 
 + **🤖 Autonomous Materials Discovery:**  Developing computational workflows and intelligent agents for simulation, analysis, learning, and materials exploration
 
-+ **🧪 Novel Materials Design:** Connecting fundamental discoveries to the design and realization of novel materials with targeted properties and functionalities
++ **🧪 Novel Materials Design:**  Designing and realizing novel materials with targeted properties and functionalities
 
 + **🚀 Translation toward Emerging Technologies:**  Connecting fundamental discoveries with practical applications by identifying high-impact materials, evaluating technology-relevant properties, and advancing promising concepts toward engineering and commercialization.
 
