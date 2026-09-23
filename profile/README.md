@@ -50,7 +50,7 @@ We are interested not only in predicting materials, but in developing increasing
 
 ## Affiliation
 
-**Deep Quantum Materials (DeepQM) Lab**<br>
+**[Deep Quantum Materials (DeepQM) Lab](https://sites.google.com/tamu.edu/DeepQM)**<br>
 **Texas A&M University**<br>
 College Station, Texas, USA
 
